@@ -1,0 +1,33 @@
+/* Duskwater page shell: the lake canvas centred on a dusk backdrop. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; min-height: 100%; }
+body {
+  background: radial-gradient(120% 90% at 50% 0%, #2b2140 0%, #171126 55%, #0b0716 100%);
+  color: #f3e9d2;
+  font-family: Georgia, "Times New Roman", serif;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  overflow: hidden;
+}
+#stage { position: relative; line-height: 0; }
+#lake {
+  width: min(100vw, calc(100vh * 16 / 9));
+  height: auto;
+  aspect-ratio: 16 / 9;
+  border-radius: 10px;
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.65), 0 0 0 1px rgba(255, 190, 110, 0.18);
+  cursor: crosshair;
+  background: #1b2b4a;
+}
+#fallback {
+  position: absolute;
+  inset: auto 0 12px 0;
+  text-align: center;
+  font-size: 14px;
+  line-height: 1.4;
+  opacity: 0;
+  pointer-events: none;
+}
+</style>
